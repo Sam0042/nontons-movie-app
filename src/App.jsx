@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import './App.css'
 import { Route, Routes } from 'react-router-dom'
 import Home from './pages/Home'
@@ -8,8 +8,15 @@ import Favourites from './pages/Favourites'
 import MovieDetail from './pages/MovieDetail'
 
 function App() {
-  const [favourites, setFavourites] = useState([])
   const API_KEY = import.meta.env.VITE_TMDB_API_KEY
+  const [favourites, setFavourites] = useState(() => {
+    const savedFavourites = localStorage.getItem("favourites");
+    return savedFavourites ? JSON.parse(savedFavourites) : [];
+  });
+
+  useEffect(() => {
+    localStorage.setItem("favourites", JSON.stringify(favourites));
+  }, [favourites]);
 
   return (
     <main>
