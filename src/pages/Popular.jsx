@@ -12,7 +12,7 @@ function Popular({ API_KEY, favourites, setFavourites }) {
     useEffect(() => {
         async function getPopular() {
             try {
-                const URL = `https://api.themoviedb.org/3//movie/popular?api_key=${API_KEY}`
+                const URL = `https://api.themoviedb.org/3//movie/popular?api_key=${API_KEY}&page=2`
                 const response = await axios(URL)
                 setPopular(response.data.results)
             }

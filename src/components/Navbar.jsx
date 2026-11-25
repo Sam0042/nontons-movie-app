@@ -30,7 +30,7 @@ function Navbar({ favourites, activePath }) {
         <div className={`sticky top-0 z-50 ${scrolled ? 'bg-black/80' : 'bg-black'} py-2 px-4`}>
             <nav className="flex justify-between items-center w-[92%] mx-auto py-1 ">
                 <Link to={'/'}>
-                    <h1 className="text-orange-700 font-bold text-xl">NONTONS</h1>
+                    <img src="/images/tab-logo.png" alt="" className="w-25" />
                 </Link>
                 <Link to={'/favourites'} className="md:!hidden p-1 flex justify-center relative">
                     <FontAwesomeIcon icon={heartReg} className="text-white font-bold text-2xl" />

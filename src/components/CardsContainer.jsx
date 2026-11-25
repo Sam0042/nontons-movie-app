@@ -43,8 +43,9 @@ function CardsContainer({ datas, setDatas, setFavourites, favouritesPage, favour
                 </p>
                 {
                     filteredMovies.length != 0 ?
-                        <div className={`grid gap-2 ${favouritesPage ? 'grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 2xl:grid-cols-6'
-                            : 'grid-cols-3 md:grid-cols-5 lg:grid-cols-6 xl:grid-cols-7 2xl:grid-cols-8'}`}>
+                        <div className={`grid gap-2 ${favouritesPage ? 'grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 2xl:grid-cols-7'
+                            : 'grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 2xl:grid-cols-7'}`}>
+
                             {filteredMovies.map((data) => {
                                 return (
                                     <Link to={`/detail/${data.id}`} key={data.id} state={{ from: location.pathname }}>
