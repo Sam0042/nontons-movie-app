@@ -185,7 +185,7 @@ export default function MovieDetail({ API_KEY, favourites, setFavourites }) {
                         <div className="absolute inset-0 bg-gradient-to-t from-black via-black/70 to-transparent"></div>
 
                         {/* Left Gradient - Desktop */}
-                        <div className="hidden lg:block absolute inset-0 bg-gradient-to-r from-black/80 via-black/40 to-transparent"></div>
+                        <div className="hidden lg:block absolute inset-0 bg-gradient-to-r from-black/50 via-black/40 to-transparent"></div>
 
                         {/* Back Button - Desktop */}
                         <button

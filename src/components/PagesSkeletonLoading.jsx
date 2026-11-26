@@ -50,12 +50,13 @@ function PagesSkeletonLoading() {
                 <div className="h-7 w-40 bg-gray-800 rounded border-l-4 pl-3 my-5"></div>
 
                 {/* Grid Skeleton */}
-                <div className={`grid gap-2 grid-cols-3 md:grid-cols-5 lg:grid-cols-6 xl:grid-cols-7 2xl:grid-cols-8'
+                <div className={`grid gap-2 
+                             grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 2xl:grid-cols-7'
                             }`}>
-                    {Array.from({ length: 6 }).map((_, index) => (
+                    {Array.from({ length: 5 }).map((_, index) => (
                         <div key={index} className="min-w-0">
                             {/* Poster */}
-                            <div className="aspect-[2/3] w-full bg-gray-800 rounded-lg"></div>
+                            <div className="aspect-[2/3] w-full bg-gray-800 rounded-xl"></div>
 
                             {/* Movie Title */}
                             <div className="h-3 w-3/4 bg-gray-800 rounded mt-2"></div>
